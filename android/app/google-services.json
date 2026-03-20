@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130964192781",
+    "project_id": "inventariomiscelaniachiqui",
+    "storage_bucket": "inventariomiscelaniachiqui.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130964192781:android:35ee510fba5ef0610a9f44",
+        "android_client_info": {
+          "package_name": "com.miscelania.chiqui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiKZIjJKG0aNLQnC-d4AiR5n0JjQs07Js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ========== REGLAS PARA USUARIOS ==========
+    match /users/{userId} {
+      // Permitir lectura y escritura para usuarios
+      allow read, write: if true;
+    }
+    
+    // ========== REGLAS PARA PRODUCTOS ==========
+    match /products/{productId} {
+      // Permitir lectura y escritura para productos
+      allow read, write: if true;
+    }
+    
+    // ========== REGLAS PARA VENTAS ==========
+    match /sales/{saleId} {
+      // Permitir lectura y escritura para ventas
+      allow read, write: if true;
+    }
+    
+    // ========== REGLAS PARA CONTADORES ==========
+    match /counters/{counterId} {
+      // Permitir lectura y escritura para contadores
+      allow read, write: if true;
+    }
+    
+    // ========== REGLAS PARA NOTIFICACIONES ==========
+    match /notifications/{notificationId} {
+      // Permitir lectura y escritura para notificaciones
+      allow read, write: if true;
+    }
+    
+    // ========== REGLAS GENERALES ==========
+    // Para cualquier otra colección
+    match /{document=**} {
+      // Permitir acceso básico
+      allow read, write: if true;
+    }
+  }
+}
